@@ -1,0 +1,63 @@
+# ==============================================================
+# NEXUS – zentrale .gitignore (Hauptordner)
+# Ergänzt die bestehende Frontend/.gitignore, ersetzt sie nicht.
+# ==============================================================
+
+# --- Abhängigkeiten ---
+node_modules/
+
+# --- Build-Ausgaben ---
+dist/
+out-tsc/
+tmp/
+.tmp/
+
+# --- Angular Cache ---
+.angular/
+
+# --- Testabdeckung ---
+coverage/
+
+# --- Umgebungsvariablen (.env) ---
+.env
+.env.*
+*.env
+!.env.example
+!.env.sample
+
+# --- Geheime Zugangsdaten / Schlüssel ---
+secrets/
+*.secret
+*.secrets
+credentials.json
+*credentials*.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+id_rsa*
+id_ed25519*
+
+# --- Supabase: lokale und temporäre Dateien ---
+supabase/.temp/
+supabase/.branches/
+supabase/.env
+supabase/**/.env
+supabase/volumes/
+supabase/logs/
+
+# --- Logs ---
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# --- Systemdateien ---
+.DS_Store
+Thumbs.db
+desktop.ini
